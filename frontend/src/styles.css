@@ -1,0 +1,33 @@
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+.auth-background {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 18% 18%, rgba(194, 123, 69, 0.13), transparent 34%),
+    linear-gradient(145deg, #eef3f8, #f8f6f1);
+}
+
+.book-cover-fallback {
+  display: grid;
+  min-height: 172px;
+  place-items: center;
+  color: #63809b;
+  background: linear-gradient(135deg, #eaf0f6, #f6f2ec);
+}

@@ -1,0 +1,10 @@
+backend/target/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Environment files (keep safe examples versionable)
+**/.env
+**/.env.*
+!**/.env.example
