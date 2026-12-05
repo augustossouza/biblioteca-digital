@@ -79,6 +79,10 @@ Ative `prod` e configure as variáveis abaixo no ambiente do backend (não as gr
 
 O driver PostgreSQL é incluído no backend. Configure no provedor de hospedagem a URL, o usuário e a senha entregues pelo banco; nenhum valor de credencial é fornecido pelo projeto. Use armazenamento persistente no banco e HTTPS na publicação.
 
+#### Render com Docker
+
+Crie um Web Service no Render com o diretório raiz `backend` e o caminho do Dockerfile `Dockerfile` (relativo ao diretório raiz). Configure as variáveis de ambiente obrigatórias acima (`DATABASE_URL`, `DATABASE_USERNAME`, `DATABASE_PASSWORD`, `JWT_SECRET` e `FRONTEND_ORIGIN`). A imagem ativa o perfil `prod`; a aplicação lê a porta atribuída pelo Render através de `PORT`, com fallback para `8080`. Não é necessário definir credenciais no Dockerfile.
+
 Configurações reconhecidas:
 
 | Variável | Padrão | Descrição |
