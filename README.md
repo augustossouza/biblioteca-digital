@@ -73,7 +73,7 @@ Ative `prod` e configure as variáveis abaixo no ambiente do backend (não as gr
 | `DATABASE_USERNAME` | Sim | Usuário fornecido pelo ambiente de banco |
 | `DATABASE_PASSWORD` | Sim | Senha fornecida pelo ambiente de banco |
 | `JWT_SECRET` | Sim | Chave Base64 aleatória com pelo menos 32 bytes |
-| `FRONTEND_ORIGIN` | Sim | Origem pública do frontend, por exemplo `https://app.seu-dominio` |
+| `FRONTEND_ORIGIN` | Sim | Origem pública do frontend: `https://biblioteca-digital-jr4579oz3-augusto-ce75.vercel.app` |
 | `PORT` | Não | Porta do backend (padrão `8080`) |
 | `JWT_EXPIRATION_MS` | Não | Validade do token em milissegundos (padrão `3600000`) |
 
@@ -182,8 +182,13 @@ Os erros da API incluem status, mensagem, caminho e, em erros de validação, ca
 
 No Swagger, use **Authorize** e informe o token retornado pelo login/registro. O frontend armazena a sessão em `sessionStorage` durante a aba e envia o token no cabeçalho `Authorization` das requisições protegidas; o botão **Sair** encerra a sessão local.
 
+## Acesso à aplicação
+
+- Frontend: [https://biblioteca-digital-jr4579oz3-augusto-ce75.vercel.app](https://biblioteca-digital-jr4579oz3-augusto-ce75.vercel.app)
+- Backend/API: [https://biblioteca-digital-yq9q.onrender.com](https://biblioteca-digital-yq9q.onrender.com)
+- Swagger: [https://biblioteca-digital-yq9q.onrender.com/swagger-ui/index.html](https://biblioteca-digital-yq9q.onrender.com/swagger-ui/index.html)
+- Repositório GitHub: [https://github.com/augustossouza/biblioteca-digital](https://github.com/augustossouza/biblioteca-digital)
+
 ## Entrega
 
-- Repositório GitHub: **inserir link após publicação**
-- Deploy: **não configurado**
 - Vídeo de demonstração (Drive/YouTube): **inserir link após gravação**
